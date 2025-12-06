@@ -1,0 +1,13 @@
+export default function HomePage() {
+  return (
+    <div style={{ padding: "20px", textAlign: "center" }}>
+      <h2 style={{ color: "#FF5733" }}>Welcome to Free Movie Tickets Online</h2>
+      <p>Book your favorite movie tickets online without any charges!</p>
+      <a href="/movies">
+        <button style={{ backgroundColor: "#FF5733", color: "#FFF", padding: "10px 20px", border: "none", borderRadius: "5px" }}>
+          Browse Movies
+        </button>
+      </a>
+    </div>
+  );
+}
